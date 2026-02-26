@@ -3,7 +3,8 @@
   "name": "Accessible Page Eval",
   "version": "1.0.0",
   "description": "Evaluates page accessibility and shows a traffic light icon based on pass rate.",
-  "permissions": ["activeTab", "scripting"],
+  "permissions": ["scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
   "action": {
     "default_popup": "popup.html",
     "default_icon": {
